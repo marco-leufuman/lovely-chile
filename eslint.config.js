@@ -7,7 +7,6 @@ import eslintConfigPrettier from 'eslint-config-prettier/flat'
 
 export default defineConfig([
   globalIgnores(['dist']),
-  eslintConfigPrettier,
   {
     files: ['**/*.{js,jsx}'],
     extends: [
@@ -20,4 +19,5 @@ export default defineConfig([
       parserOptions: { ecmaFeatures: { jsx: true } },
     },
   },
+  eslintConfigPrettier,
 ])
