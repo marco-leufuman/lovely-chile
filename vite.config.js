@@ -8,4 +8,8 @@ export default defineConfig({
     // Sin assets embebidos en base64: permite una CSP estricta (font-src 'self')
     assetsInlineLimit: 0,
   },
+  test: {
+    environment: 'jsdom',
+    setupFiles: './src/setupTests.js',
+  },
 })
